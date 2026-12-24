@@ -23,8 +23,8 @@ triggers the publish workflow.
 Releases publish via GitHub Actions using npm trusted publishing (OIDC, no
 stored token), which attaches provenance given `id-token: write`. This repo is
 already configured; to set up a new package, run
-`npm trust github <pkg> --file publish.yml --repo GMOD/<repo>` (needs npm
-`>=11.10.0` and 2FA).
+`npm trust github <pkg> --file publish.yml --repo GMOD/<repo> --allow-publish` (needs npm
+`>=11.15.0` and 2FA).
 
 Once npm publish succeeds, the `release` job creates the GitHub release for the
 tag, taking its notes from that version's CHANGELOG.md section.
