@@ -62,7 +62,7 @@ function parseIxxLine(line: string): Checkpoint {
 
 // the fields after an ix record's term are `record,hitCount`; the count is unused
 function recordOf(field: string) {
-  const comma = field.indexOf(',')
+  const comma = field.lastIndexOf(',')
   return comma === -1 ? field : field.slice(0, comma)
 }
 
