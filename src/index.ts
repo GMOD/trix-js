@@ -84,16 +84,7 @@ export default class Trix {
   private getIndex() {
     this.indexCache ??= this.ixxFile
       .readFile({ encoding: 'utf8' })
-      .then(file =>
-        file
-          .split('\n')
-          .filter(Boolean)
-          .map(parseIxxLine)
-          // ixixx cuts a prefix at a utf-16 length, and half a surrogate pair
-          // is written as U+FFFD. such a prefix no longer says where it sorts,
-          // so start from an earlier checkpoint
-          .filter(({ prefix }) => !prefix.endsWith('\uFFFD')),
-      )
+      .then(file => file.split('\n').filter(Boolean).map(parseIxxLine))
       .catch((error: unknown) => {
         // clear so the next caller retries instead of getting a stuck rejection
         this.indexCache = undefined
