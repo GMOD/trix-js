@@ -1,3 +1,20 @@
+## [3.2.4](https://github.com/GMOD/trix-js/compare/v3.2.3...v3.2.4) (2026-12-26)
+
+### Documentation
+
+- Npm trust needs --allow-publish and npm 11.15 ([c6afe59](https://github.com/GMOD/trix-js/commit/c6afe59b8e7196af86ed715f465116ba2a7eea28))
+
+### Other Changes
+
+- Delete CLAUDE.md files whose content the tree already shows ([3a90558](https://github.com/GMOD/trix-js/commit/3a90558ec7ed3306222de303bb074e2662a3bd8e))
+- Find a word whose ixx checkpoint prefix was cut inside a surrogate pair ([c6a259a](https://github.com/GMOD/trix-js/commit/c6a259ae60d39e93f20f570a224e8ce5c6cb0a62))
+- Return a record id that contains a comma whole instead of cut at the comma ([f2579d1](https://github.com/GMOD/trix-js/commit/f2579d142c885e601e410256d0e1682b3aa725e0))
+- Test that every word of an ixixx-written index is found ([67db2ae](https://github.com/GMOD/trix-js/commit/67db2aea2814b2a021388a2c22e07536e201efa5))
+
+### Reverts
+
+- An ixx prefix cut inside a surrogate pair is read as before ([4dce087](https://github.com/GMOD/trix-js/commit/4dce087ccf251ccc946a74f19c6713ded053b172))
+
 ## [3.2.3](https://github.com/GMOD/trix-js/compare/v3.2.2...v3.2.3) (2026-11-15)
 
 ### Chores
